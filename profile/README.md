@@ -60,7 +60,25 @@ Leads gameplay systems architecture, technical implementation and system-level i
 
 ## 📡 Project Updates
 
-### 🎃 Halloween 2026 — One Year of Zhovten Games
+### ☂️ 2026 — Umbrella Update
+
+**From Research to Reality — Zhovten Games × IRONCREED**
+
+Our first full calendar year connected research, engineering and game production.
+
+| Layer | What changed |
+| --- | --- |
+| **Research** | Studies of horror, language, literate programming and software architecture led to our first research publications and a reproducible publishing pipeline. |
+| **IRONCREED** | Our engineering practice took shape through applied development, automation and architecture, including the experimental HMAP project and SPIDER methodology. |
+| **InterDead** | The first closed beta launched in October, powered by a portable C++ narrative core. We continue to develop its browser-based and Unreal Engine projections. |
+| **Whisper of the Carpathians — «Шепіт Карпат»** | We continued our collaboration with [Elaris Studio](https://github.com/Elaris-Studio) on a portable narrative system integrated into their Unity game. |
+
+In January 2027, we plan to publish new beta builds and demonstrations. We will also continue testing InterDead's narrative design through tabletop role-playing sessions and introduce video development updates during the year.
+
+→ **[Read the complete 2026 annual review on zhovten.games](https://zhovten.games/blog/2026-from-research-to-reality/)** (EN / UK / RU / JA)
+
+<details>
+<summary>🎃 Halloween 2026 — One Year of Zhovten Games</summary>
 
 This October, InterDead's narrative architecture became a working technical system.
 
@@ -82,6 +100,8 @@ Narrative source
 By New Year, we aim to release the first public beta of the game's narrative core: a playable WebAssembly slice covering the first two chapters. This remains a development target, dependent on content readiness and the current testing cycle. Our broader annual review is planned for the end of December; the first Unreal Engine implementation is a further goal for 2027.
 
 → **[Read the complete Halloween 2026 anniversary update on zhovten.games](https://zhovten.games/blog/one-year-of-zhovten-games-halloween-2026/)**
+
+</details>
 
 <details>
 <summary>☂️Summer 2026 — Umbrella Update</summary>
